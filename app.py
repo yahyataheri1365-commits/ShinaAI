@@ -26,7 +26,7 @@ def chat(body: ChatRequest):
     if not message:
         raise HTTPException(status_code=400, detail="پیام خالی است")
 
-    api_key = os.getenv("OPENAI_API_KEY")
+    api_key = os.getenv("key_2kZMC7FyLohExj8c")
     if not api_key:
         raise HTTPException(
             status_code=503,
