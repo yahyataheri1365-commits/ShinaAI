@@ -15,7 +15,7 @@ class ShinaApp:
         self.root.geometry("900x650")
         self.root.minsize(700, 520)
         self.root.configure(bg="#071426")
-        self.server_url = os.environ.get("SHINA_SERVER_URL", "https://shinaai.onrender.com")
+        self.server_url = os.environ.get("SHINA_SERVER_URL", "")
         self.busy = False
         self._style()
         self._build()
