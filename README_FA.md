@@ -52,8 +52,8 @@ uvicorn app:app --host 127.0.0.1 --port 8000
 این متغیرها را فقط در Environment Variables میزبان سرور تعریف کنید:
 
 - `SHINA_API_KEY`: کلید API ارائه‌دهندهٔ هوش مصنوعی
-- `SHINA_MODEL`: شناسهٔ دقیق مدل فعال در حساب ارائه‌دهنده
-- `SHINA_BASE_URL`: آدرس پایهٔ API سازگار با OpenAI؛ برای OpenAI مستقیم می‌تواند خالی باشد.
+- `SHINA_MODEL`: شناسهٔ مدل (پیش‌فرض: `openai/gpt-6-luna`)
+- `SHINA_BASE_URL`: آدرس پایهٔ API (پیش‌فرض HibanaCloud: `https://api-ai.hibanacloud.ir/v1`). برای OpenAI مستقیم، مقدار را به آدرس مناسب تغییر دهید.
 
 کلید API را داخل برنامهٔ ویندوز، فایل‌های مخزن، README یا کد عمومی قرار ندهید. مقدار `SHINA_BASE_URL` باید دقیقاً از مستندات ارائه‌دهنده گرفته شود؛ مسیرهای `/chat/completions` یا `/responses` را حدس نزنید.
 
