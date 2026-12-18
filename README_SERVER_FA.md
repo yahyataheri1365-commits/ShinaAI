@@ -4,8 +4,8 @@
 
 ## متغیرهای لازم
 - `SHINA_API_KEY`: کلید API ارائه‌دهنده
-- `SHINA_MODEL`: شناسهٔ مدل
-- `SHINA_BASE_URL`: آدرس پایهٔ API سازگار با OpenAI (اختیاری برای OpenAI مستقیم)
+- `SHINA_MODEL`: شناسهٔ مدل (پیش‌فرض: `openai/gpt-6-luna`)
+- `SHINA_BASE_URL`: آدرس پایهٔ API (پیش‌فرض HibanaCloud: `https://api-ai.hibanacloud.ir/v1`)
 
 هیچ‌کدام از کلیدها را در GitHub یا کد دسکتاپ قرار ندهید. این پروژه خودش حساب میزبانی یا اعتبار API ایجاد نمی‌کند.
 
