@@ -31,8 +31,8 @@ def chat(body: ChatRequest):
         raise HTTPException(status_code=400, detail="پیام خالی است")
 
     api_key = os.getenv("SHINA_API_KEY")
-    model = os.getenv("SHINA_MODEL")
-    base_url = os.getenv("SHINA_BASE_URL")
+    model = os.getenv("SHINA_MODEL", "openai/gpt-6-luna")
+    base_url = os.getenv("SHINA_BASE_URL", "https://api-ai.hibanacloud.ir/v1")
 
     if not api_key or not model:
         raise HTTPException(
